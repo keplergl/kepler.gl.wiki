@@ -1,5 +1,7 @@
 _(This page is currently being worked on)_
 
+Legend of Annotations
+
 🌑 Not Started
 🌓 In Progress
 🌕 Completed
