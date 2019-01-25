@@ -90,7 +90,7 @@ One of kepler.gl’s strong competitive edge is its ability to process and visua
 
 To resolve rendering lags caused by expensive CPU computation during dynamic filtering, we will move some of the filtering logic to GPU, using deck.gl’s customized filtering shader module. To improve aggregation speed, we will also integrate with deck.gl’s GPU grid aggregation layer.
 
-* #### <img src="https://img.shields.io/badge/P0-large-red.svg?style=flat-square&colorA=rgba(177,0,38,0.8)&colorB=rgb(90,174,97)" alt="P0-large" style="vertical-align: text-top;"/> GPU data filtering integration
+* #### <img src="https://img.shields.io/badge/P0-large-red.svg?style=flat-square&colorA=rgba(177,0,38,0.8)&colorB=rgb(90,174,97)" alt="P0-large" style="vertical-align: text-top"/> GPU data filtering integration
     [**RFC**](https://github.com/uber/kepler.gl/issues/328)
 
     CPU filtering causes lagging on large datasets, especially during time playback. We will move dynamic data filtering logic into the GPU side, using customized shader modules by deck.gl ([data-filter-rfc](https://github.com/uber/deck.gl/blob/master/dev-docs/RFCs/v6.0/data-filter-rfc.md)). This will not apply to all filters, only the filters that require constant updates: time filter and range slider.
