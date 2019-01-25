@@ -24,16 +24,16 @@
             - [Export map as a video](#-export-map-as-a-video)
             - [Export map as a gif](#-export-map-as-a-gif)
         - [Documentation][8]
-            - [Contribution Guidelines for GitHub community]            (#-contribution-guidelines-for-github-community)
+            - [Contribution Guidelines for GitHub community](#-contribution-guidelines-for-github-community)
             - [Publish public roadmap](#-publish-public-roadmap)
             - [Add Q&A and best practices](#-add-qa-and-best-practices)
             - [Add API Documentations](#-add-api-documentations)
     - [Milestone 2. Advancing Geo-analytics][9]
         - [Geo Operations][10]
-            - [Allow drawing on map to create paths and polygons]           (#-allow-drawing-on-map-to-create-paths-and-polygons)
+            - [Allow drawing on map to create paths and polygons](#-allow-drawing-on-map-to-create-paths-and-polygons)
             - [Allow filtering by geo boundaries](#-allow-filtering-by-geo-boundaries)
             - [Able to highlight an area](#-able-to-highlight-an-area)
-            - [Allow connecting points based on sequence]           (#-allow-connecting-points-based-on-sequence)
+            - [Allow connecting points based on sequence](#-allow-connecting-points-based-on-sequence)
             - [Aggregate points by geo-boundaries](#-aggregate-points-by-geo-boundaries)
         - [Advanced Layers][11]
             - [H3 aggregation in hexbin layer](#-h3-aggregation-in-hexbin-layer)
