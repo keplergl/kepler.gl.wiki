@@ -64,7 +64,7 @@ Mar 1 2019 - Jun 30 2019
 
 Jul 1 2019 - Aug 30 2019
 
-![image alt text](image_0.png)
+![timeline](https://d1a3f4spazzrp4.cloudfront.net/kepler.gl/wiki/roadmap/timeline.png)
 
 # Features
 
@@ -94,9 +94,9 @@ To resolve rendering lags caused by expensive CPU computation during dynamic fil
 
     * CPU filtering causes lagging on large datasets, especially during time playback. We will move dynamic data filtering logic into the GPU side, using customized shader modules by deck.gl ([data-filter-rfc](https://github.com/uber/deck.gl/blob/master/dev-docs/RFCs/v6.0/data-filter-rfc.md)). This will not apply to all filters, only the filters that require constant updates: time filter and range slider.
 
-* <img src="https://img.shields.io/badge/P1-medium-red.svg?style=flat-square&colorA=rgb(253,141,60)&colorB=rgb(90,174,97)" alt="P1-medium" style="vertical-align: text-top;"/> **GPU aggregation layer integration [[**rfc**](https://github.com/uber/kepler.gl/issues/329)]
+* <img src="https://img.shields.io/badge/P1-medium-red.svg?style=flat-square&colorA=rgb(253,141,60)&colorB=rgb(90,174,97)" alt="P1-medium" style="vertical-align: text-top;"/> **GPU aggregation layer integration** [[**rfc**](https://github.com/uber/kepler.gl/issues/329)]
 
-    ![image alt text](image_1.gif)
+    ![GPU Aggregation Grid](https://d1a3f4spazzrp4.cloudfront.net/kepler.gl/wiki/roadmap/gpu_grid.gif)
 
     * Work with the deck.gl team to add [GPU accelerated aggregation](https://docs.google.com/document/d/1wqwZItMiQR14CuXVDKlc0akRDCYfxB8aALru9i_gEHY/edit#) [[rfc: GPU Aggregation enhancements](https://github.com/uber/deck.gl/blob/master/dev-docs/RFCs/v7.x/gpu-aggregation-enhancements.md)] in grid layer.
 
@@ -148,7 +148,7 @@ For this milestone, we aim to add more functions around exporting and sharing th
 
 * <img src="https://img.shields.io/badge/P0-medium-red.svg?style=flat-square&colorA=rgba(177,0,38,0.8)&colorB=rgb(90,174,97)" alt="P0-medium" style="vertical-align: text-top;"/> **kepler.gl for jupyter notebook** [[**rfc**](https://github.com/uber/kepler.gl/pull/285)]
 
-  ![image alt text](image_2.gif)
+  ![Kepler.gl for Jupyter Notebook](https://d1a3f4spazzrp4.cloudfront.net/kepler.gl/wiki/roadmap/jupyter.gif)
 
     * Publish a kepler.gl for Jupyter python package to load kepler.gl inside Jupyter notebook.
 
@@ -198,7 +198,7 @@ Many users compare kepler.gl to Carto or ArcGIS.  Both apps offer extensive geos
 
 * <img src="https://img.shields.io/badge/P0-large-red.svg?style=flat-square&colorA=rgba(177,0,38,0.8)&colorB=rgba(1,102,94,0.9)" alt="P0-large" style="vertical-align: text-top;"/> **Allow drawing on a map to create path and polygons**
 
-  ![image alt text](image_3.png)
+  ![Free Draw](https://d1a3f4spazzrp4.cloudfront.net/kepler.gl/wiki/roadmap/free_draw.png)
 
     * Use [nebula.gl](https://neb.gl/#/) to allow a user to freely draw on the map and create polygons and paths. New geometries will be added to a geometry filter.
 
@@ -226,7 +226,7 @@ Many users compare kepler.gl to Carto or ArcGIS.  Both apps offer extensive geos
 
 * <img src="https://img.shields.io/badge/P0-large-red.svg?style=flat-square&colorA=rgba(177,0,38,0.8)&colorB=rgba(1,102,94,0.9)" alt="P0-large" style="vertical-align: text-top;"/> **Aggregate points by geo-boundaries**
 
-  ![image alt text](image_4.png)
+  ![Aggregate points by Geo](https://d1a3f4spazzrp4.cloudfront.net/kepler.gl/wiki/roadmap/geo_aggregate.png)
 
   Besides grid and hexbin, another most used aggregation style is by geo-boundaries such as country, state and county boundary. Adding to our existing aggregation layer, we will create a new polygon aggregation layer that aggregates points by polygon, it will provide a similar set of aggregation options the grid/hex layer provides.
 
@@ -246,11 +246,11 @@ Besides layers with basic primitives, we are invested in bringing more advanced 
 
     * Allow download aggregation results
 
-* <img src="https://img.shields.io/badge/P0-medium-red.svg?style=flat-square&colorA=rgba(177,0,38,0.8)&colorB=rgb(90,174,97)" alt="P0-medium" style="vertical-align: text-top;"/> ****Add edge bundling layer**
+* <img src="https://img.shields.io/badge/P0-medium-red.svg?style=flat-square&colorA=rgba(177,0,38,0.8)&colorB=rgb(90,174,97)" alt="P0-medium" style="vertical-align: text-top;"/> **Add edge bundling layer**
 
   Arcs and lines are important visual primitives to encode origin-destination visualizations. However, when data gets too large, these visualizations can become unreadable, hiding away underlying patterns. Edge-bundling has been used to reduce visual clutter. To enhance the arc and line layer, we will use the [Multilevel Agglomerative Edge Bundling ](http://yifanhu.net/PUB/edge_bundling.pdf)method presented in [this paper](http://yifanhu.net/PUB/edge_bundling.pdf). Based on the javascript implementation in [mingle](https://github.com/philogb/mingle).
 
-  ![image alt text](image_5.png)
+  ![Edge Bundling](https://d1a3f4spazzrp4.cloudfront.net/kepler.gl/wiki/roadmap/edge_bundling.png)
 
     * Add an edge bundling layer to bundle lines together
 
@@ -260,7 +260,7 @@ Besides layers with basic primitives, we are invested in bringing more advanced 
 
   Add arrows to indicate directions. Arrow can be added to arc and line layer or as a separate layer type.
 
-  ![image alt text](image_6.png)
+  ![Arrow Layer](https://d1a3f4spazzrp4.cloudfront.net/kepler.gl/wiki/roadmap/arrow_layer.png)
 
     * Option to display arrow at the target of the arc and line, with a list of arrow shape for selection and slider to adjust arrow size.
 
@@ -270,7 +270,7 @@ Besides layers with basic primitives, we are invested in bringing more advanced 
 
   Deck.gl trip layer is probably the most popular layer so far. To support trip animation in kepler.gl, we will add a trip layer into it and allow customize animation.
 
-  ![image alt text](image_7.png)
+  ![Trip Layer](https://d1a3f4spazzrp4.cloudfront.net/kepler.gl/wiki/roadmap/trip_layer.png)
 
     * Add [trip animation layer](http://deck.gl/#/examples/custom-layers/trip-routes) to animate paths from a sequence of points
 
@@ -294,7 +294,7 @@ We will improve the usability of layers, filters, and interactions based on freq
 
 * <img src="https://img.shields.io/badge/P0-small-red.svg?style=flat-square&colorA=rgba(177,0,38,0.8)&colorB=rgb(166,216,90)" alt="P0-small" style="vertical-align: text-top;"/> **Customize color scale and palette**
 
-  ![image alt text](image_8.png)
+  ![Enter Custom Palatte](https://d1a3f4spazzrp4.cloudfront.net/kepler.gl/wiki/roadmap/custom_palatte.png)
 
     * Allow inputting value & range for each assigned color
 
