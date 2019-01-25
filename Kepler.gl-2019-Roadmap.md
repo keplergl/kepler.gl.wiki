@@ -12,8 +12,8 @@
 -   [Features][4]
     - [Milestone 1. Performance and Ubiquitous][5]
         - [Performance Improvement][6]
-            - [GPU data filtering integration](#gpu-data-filtering-integration)
-            - [GPU aggregation layer integration](#gpu-aggregation-layer-integration)
+            - [GPU data filtering integration](#-gpu-data-filtering-integration)
+            - [GPU aggregation layer integration](#-gpu-aggregation-layer-integration)
         - [Easy Sharing and Embedding][7]
         - [Documentation][8]
     - [Milestone 2. Advancing Geo-analytics][9]
