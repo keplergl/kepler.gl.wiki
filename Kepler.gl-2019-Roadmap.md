@@ -11,7 +11,7 @@
 -   [Vision Statement][2]
 -   [Milestones][3]
 -   [Features][4]
-    - [Milestone1. Performance and Ubiquitous][5]
+    - [Milestone 1. Performance and Ubiquitous][5]
         - [Performance Improvement][6]
         - [Easy Sharing and Embedding][7]
         - [Documentation][8]
@@ -82,7 +82,7 @@ Jul 1 2019 - Aug 30 2019
 <img src="https://img.shields.io/badge/-small-yellowgreen.svg?style=flat-square&colorB=rgb(166,216,90)" alt="small" style="vertical-align: text-top;"/>
 
 
-## Milestone1. Performance and Ubiquitous
+## Milestone 1. Performance and Ubiquitous
 
 ### Performance Improvement
 
@@ -424,7 +424,7 @@ Kepler.gl’s drag and drop CSV/JSON upload is easy and intuitive, however, user
 [2]: #vision-statement
 [3]: #milestones
 [4]: #features
-[5]: #milestone1.-performance-and-ubiquitous
+[5]: #milestone-1.-performance-and-ubiquitous
 [6]: #performance-improvement
 [7]: #easy-sharing-and-embedding
 [8]: #documentation
