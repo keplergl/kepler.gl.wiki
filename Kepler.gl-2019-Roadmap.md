@@ -1,4 +1,3 @@
-# Kepler.gl 2019 Roadmap
 
 **Author: Shan He**
 
