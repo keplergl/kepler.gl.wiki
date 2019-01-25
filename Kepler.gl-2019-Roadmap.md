@@ -6,13 +6,14 @@
 
 
 ### Table of Contents
-
 -   [Background][1]
 -   [Vision Statement][2]
 -   [Milestones][3]
 -   [Features][4]
     - [Milestone 1. Performance and Ubiquitous][5]
         - [Performance Improvement][6]
+            - [GPU data filtering integration](#gpu-data-filtering-integration)
+            - [GPU aggregation layer integration](#gpu-aggregation-layer-integration)
         - [Easy Sharing and Embedding][7]
         - [Documentation][8]
     - [Milestone 2. Advancing Geo-analytics][9]
@@ -29,8 +30,6 @@
         - [Data Manipulation][20]
         - [Location Data Integration][21]
 -   [Backlogs][22]
-
-
 
 # Background
 
