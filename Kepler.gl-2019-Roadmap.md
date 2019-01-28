@@ -150,7 +150,7 @@ The top category of requests from our users is around the ability to easy share 
 
 For this milestone, we aim to add more functions around exporting and sharing through a range of channels. We will also branch out to other popular data science tools - tableau and juypter, and provide kepler.gl plugins.
 
-* #### Better image export | [**RFC**](https://github.com/uber/kepler.gl/issues/326) | !![P0 small][p0-small]![not started][not-started]
+* #### Better image export | [**RFC**](https://github.com/uber/kepler.gl/issues/326) | ![P0 small][p0-small]![not started][not-started]
 
     * Fix image export silently fail
 
@@ -182,7 +182,7 @@ For this milestone, we aim to add more functions around exporting and sharing th
 
     * Add build script to create a umd bundle
 
-* #### kepler.gl for jupyter notebook | [**RFC**](https://github.com/uber/kepler.gl/pull/285) | ![P0 medium][p0-medium] ![in progress][in-progress]
+* #### kepler.gl for jupyter notebook | [**RFC**](https://github.com/uber/kepler.gl/pull/285) | ![P0 medium][p0-medium]![in progress][in-progress]
 
   ![Kepler.gl for Jupyter Notebook](https://d1a3f4spazzrp4.cloudfront.net/kepler.gl/wiki/roadmap/jupyter.gif)
 
