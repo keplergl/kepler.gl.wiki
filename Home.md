@@ -1,1 +1,1 @@
-Welcome to the kepler.gl wiki!
+Welcome to the kepler.gl wiki! We just published our [2019 roadmap](https://github.com/uber/kepler.gl/wiki/Kepler.gl-2019-Roadmap)! If you wish to contribute to kepler.gl, take a look at it and pick an item!
