@@ -112,14 +112,11 @@ Jul 1 2019 - Aug 30 2019
 # Features
 
 
-| **Priority**   |      <img src="https://img.shields.io/badge/-P0-red.svg?style=flat-square&colorB=rgba(177,0,38,0.8)" alt="P0" style="vertical-align: text-top;"/> <img src="https://img.shields.io/badge/-P1-orange.svg?style=flat-square&colorB=rgb(253,141,60)" alt="P1" style="vertical-align: text-top;"/> <img src="https://img.shields.io/badge/-P2-yellow.svg?style=flat-square&colorB=rgb(254,217,118)" alt="P2" style="vertical-align: text-top;"/>      |
+| **Priority**   |      <img src="https://img.shields.io/badge/-P0-red.svg?style=flat-square&colorB=rgba(177,0,38,0.8)" alt="P0"/> <img src="https://img.shields.io/badge/-P1-orange.svg?style=flat-square&colorB=rgb(253,141,60)" alt="P1"/> <img src="https://img.shields.io/badge/-P2-yellow.svg?style=flat-square&colorB=rgb(254,217,118)" alt="P2"/>      |
 |------------|:-------------|
-| **Scope**  |  <img src="https://img.shields.io/badge/-large-blue.svg?style=flat-square&colorB=rgba(1,102,94,0.9)" alt="large" style="vertical-align: text-top;"/> <img src="https://img.shields.io/badge/-medium-green.svg?style=flat-square&colorB=rgb(90,174,100)" alt="medium" style="vertical-align: text-top;"/> <img src="https://img.shields.io/badge/-small-yellowgreen.svg?style=flat-square&colorB=rgb(166,216,90)" alt="small" style="vertical-align: text-top;"/> |
-| **Status** |    <img src="https://img.shields.io/badge/-not_started-lightgrey.svg?style=flat-square" alt="large" style="vertical-align: text-top;"/> <img src="https://img.shields.io/badge/-in_progress-blue.svg?style=flat-square" alt="medium" style="vertical-align: text-top;"/> <img src="https://img.shields.io/badge/-delivered-green.svg?style=flat-square" alt="small" style="vertical-align: text-top;"/>   |
+| **Scope**  |  <img src="https://img.shields.io/badge/-large-blue.svg?style=flat-square&colorB=rgba(1,102,94,0.9)" alt="large"/> <img src="https://img.shields.io/badge/-medium-green.svg?style=flat-square&colorB=rgb(90,174,100)" alt="medium"/> <img src="https://img.shields.io/badge/-small-yellowgreen.svg?style=flat-square&colorB=rgb(166,216,90)" alt="small"/> |
+| **Status** |    ![not started][not-started] <img src="https://img.shields.io/badge/-in_progress-blue.svg?style=flat-square" alt="in progress"/> <img src="https://img.shields.io/badge/-delivered-green.svg?style=flat-square" alt="small" />   |
 
-<img src="https://img.shields.io/badge/-not_started-lightgrey.svg?style=flat-square" alt="large" style="vertical-align: text-top;"/>
-<img src="https://img.shields.io/badge/-in_progress-blue.svg?style=flat-square" alt="medium" style="vertical-align: text-top;"/>
-<img src="https://img.shields.io/badge/-delivered-green.svg?style=flat-square" alt="small" style="vertical-align: text-top;"/>
 
 ## Milestone 1. Performance and Ubiquitous
 
@@ -129,14 +126,11 @@ One of kepler.gl’s strong competitive edge is its ability to process and visua
 
 To resolve rendering lags caused by expensive CPU computation during dynamic filtering, we will move some of the filtering logic to GPU, using deck.gl’s customized filtering shader module. To improve aggregation speed, we will also integrate with deck.gl’s GPU grid aggregation layer.
 
-* #### <img src="https://img.shields.io/badge/P0-large-red.svg?style=flat-square&colorA=rgba(177,0,38,0.8)&colorB=rgb(90,174,97)" alt="P0-large" style="vertical-align: text-top"/> GPU data filtering integration
-    <img src="https://img.shields.io/badge/-in_progress-blue.svg?style=flat-square" alt="medium" style="vertical-align: text-top;"/> | [**RFC**](https://github.com/uber/kepler.gl/issues/328)
+* ####  GPU data filtering integration | [**RFC**](https://github.com/uber/kepler.gl/issues/328) | ![P0 large][p0-large]![in progress][in-progress]
 
     CPU filtering causes lagging on large datasets, especially during time playback. We will move dynamic data filtering logic into the GPU side, using customized shader modules by deck.gl ([data-filter-rfc](https://github.com/uber/deck.gl/blob/master/dev-docs/RFCs/v6.0/data-filter-rfc.md)). This will not apply to all filters, only the filters that require constant updates: time filter and range slider.
 
-* #### <img src="https://img.shields.io/badge/P1-medium-red.svg?style=flat-square&colorA=rgb(253,141,60)&colorB=rgb(90,174,97)" alt="P1-medium" style="vertical-align: text-top;"/> GPU aggregation layer integration
-
-    <img src="https://img.shields.io/badge/-in_progress-blue.svg?style=flat-square" alt="medium" style="vertical-align: text-top;"/> | [**RFC**](https://github.com/uber/kepler.gl/issues/329)
+* #### GPU aggregation layer integration | [**RFC**](https://github.com/uber/kepler.gl/issues/329) | ![P1 medium][p1-medium]![in progress][in-progress]
 
     ![GPU Aggregation Grid](https://d1a3f4spazzrp4.cloudfront.net/kepler.gl/wiki/roadmap/gpu_grid.gif)
 
@@ -156,15 +150,13 @@ The top category of requests from our users is around the ability to easy share 
 
 For this milestone, we aim to add more functions around exporting and sharing through a range of channels. We will also branch out to other popular data science tools - tableau and juypter, and provide kepler.gl plugins.
 
-* #### <img src="https://img.shields.io/badge/P0-small-red.svg?style=flat-square&colorA=rgba(177,0,38,0.8)&colorB=rgb(166,216,90)" alt="P0-small" style="vertical-align: text-top;"/> Better image export
-    <img src="https://img.shields.io/badge/-not_started-lightgrey.svg?style=flat-square" alt="large" style="vertical-align: text-top;"/> | [**RFC**](https://github.com/uber/kepler.gl/issues/326)
+* #### Better image export | [**RFC**](https://github.com/uber/kepler.gl/issues/326) | !![P0 small][p0-small]![not started][not-started]
 
     * Fix image export silently fail
 
     * Allow exporting bigger resolution images
 
-* #### <img src="https://img.shields.io/badge/P0-large-red.svg?style=flat-square&colorA=rgba(177,0,38,0.8)&colorB=rgba(1,102,94,0.9)" alt="P0-large" style="vertical-align: text-top;"/> Save / share map via URL
-    <img src="https://img.shields.io/badge/-delivered-green.svg?style=flat-square" alt="small" style="vertical-align: text-top;"/> | [**RFC**](https://github.com/uber/kepler.gl/issues/263)
+* #### Save / share map via URL | [**RFC**](https://github.com/uber/kepler.gl/issues/263) | ![P0 large][p0-large]![delivered][delivered]
 
   One of the top requests from our users is the ability to share their maps with a simple URL. Sharing should a simple feature if we have a backend to store people’s data. However, kepler.gl is an open source project, and its demo app is a client-side only application where data stays in the browser. In fact, many users think it is crucial that kepler.gl doesn’t store any data for privacy reasons. In order to allow users to share their map / data with others, while at the same time staying away from using our own data storage,  we will use Dropbox as a 3rd-party data storage, and store map data / config on users private Dropbox account. Users who opt-in to share their maps with others will need a Dropbox account and manage who can access their maps by sharing the URL with others.
 
@@ -176,8 +168,7 @@ For this milestone, we aim to add more functions around exporting and sharing th
 
     * Share map via URL
 
-* #### <img src="https://img.shields.io/badge/P0-medium-red.svg?style=flat-square&colorA=rgba(177,0,38,0.8)&colorB=rgb(90,174,97)" alt="P0-medium" style="vertical-align: text-top;"/> Load data directly from an URL
-    <img src="https://img.shields.io/badge/-delivered-green.svg?style=flat-square" alt="small" style="vertical-align: text-top;"/> | [RFC](https://github.com/uber/kepler.gl/pull/260/files)
+* #### Load data directly from an URL | [RFC](https://github.com/uber/kepler.gl/pull/260/files) | ![P0 medium][p0-medium]![delivered][delivered]
 
   This feature will enable a user to add data to kepler.gl by entering a remote URL linking to raw data, bypassing the 250mb file upload limit. The URL can either contain data in json or csv format or contain the exported kepler.gl config json. A user can also add to kepler.gl/#/demo a`?mapUrl=` query string, kepler.gl will automatically load data upon loading. This will allow user to share their map with others by uploading a kepler.gl config json to gist or any other domain that CORS policy is defined.
 
@@ -185,28 +176,23 @@ For this milestone, we aim to add more functions around exporting and sharing th
 
     * Allow automatically load data with ?mapUrl= query string.
 
-* #### <img src="https://img.shields.io/badge/P0-medium-red.svg?style=flat-square&colorA=rgba(177,0,38,0.8)&colorB=rgb(90,174,97)" alt="P0-medium" style="vertical-align: text-top;"/> Publish kepler.gl to cdn
-    <img src="https://img.shields.io/badge/-in_progress-blue.svg?style=flat-square" alt="medium" style="vertical-align: text-top;"/> | [**RFC**](https://github.com/uber/kepler.gl/issues/332)
+* #### Publish kepler.gl to cdn | [**RFC**](https://github.com/uber/kepler.gl/issues/332) | ![P0 medium][p0-medium]![in progress][in-progress]
 
   Publish a kepler.gl bundle to cdn and automatically upgrade with every deploy. This will allow creating examples in codepen, exporting static map without inlining all source code.
 
     * Add build script to create a umd bundle
 
-* #### <img src="https://img.shields.io/badge/P0-medium-red.svg?style=flat-square&colorA=rgba(177,0,38,0.8)&colorB=rgb(90,174,97)" alt="P0-medium" style="vertical-align: text-top;"/> kepler.gl for jupyter notebook
-    <img src="https://img.shields.io/badge/-in_progress-blue.svg?style=flat-square" alt="medium" style="vertical-align: text-top;"/> | [**RFC**](https://github.com/uber/kepler.gl/pull/285)
+* #### kepler.gl for jupyter notebook | [**RFC**](https://github.com/uber/kepler.gl/pull/285) | ![P0 medium][p0-medium] ![in progress][in-progress]
 
   ![Kepler.gl for Jupyter Notebook](https://d1a3f4spazzrp4.cloudfront.net/kepler.gl/wiki/roadmap/jupyter.gif)
 
     * Publish a kepler.gl for Jupyter python package to load kepler.gl inside Jupyter notebook.
 
-* #### <img src="https://img.shields.io/badge/P0-large-red.svg?style=flat-square&colorA=rgba(177,0,38,0.8)&colorB=rgba(1,102,94,0.9)" alt="P0-large" style="vertical-align: text-top;"/> Embed an interactive map as HTML
-    <img src="https://img.shields.io/badge/-not_started-lightgrey.svg?style=flat-square" alt="large" style="vertical-align: text-top;"/> | [**RFC**](https://github.com/uber/kepler.gl/issues/327)
+* #### Embed an interactive map as HTML | [**RFC**](https://github.com/uber/kepler.gl/issues/327) | ![P0 large][p0-large]![not started][not-started]
 
     * In the demo app, we will allow export the current map as a single HTML with links to js in CDN. User has options to either hydrate data and config into the sample or export data/config as a separate JSON file.
 
-* #### <img src="https://img.shields.io/badge/P1-medium-red.svg?style=flat-square&colorA=rgb(253,141,60)&colorB=rgb(90,174,97)" alt="P1-medium" style="vertical-align: text-top;"/> Share directly to social media
-
-    <img src="https://img.shields.io/badge/-not_started-lightgrey.svg?style=flat-square" alt="large" style="vertical-align: text-top;"/>
+* #### Share directly to social media | ![P1 medium][p1-medium]![not started][not-started]
 
     * Save map as a URL
 
@@ -214,13 +200,11 @@ For this milestone, we aim to add more functions around exporting and sharing th
 
     * Compose a tweet using twitter API
 
-* #### <img src="https://img.shields.io/badge/P1-medium-red.svg?style=flat-square&colorA=rgb(253,141,60)&colorB=rgb(90,174,97)" alt="P1-medium" style="vertical-align: text-top;"/> Export map as a video
-    <img src="https://img.shields.io/badge/-not_started-lightgrey.svg?style=flat-square" alt="large" style="vertical-align: text-top;"/>
+* #### Export map as a video | ![P1 medium][p1-medium]![not started][not-started]
 
     * While time playback is enabled, allow exporting the animation as video sequences. They can be imported into AfterEffects or use FFmpeg to output videos.
 
-* #### <img src="https://img.shields.io/badge/P1-medium-red.svg?style=flat-square&colorA=rgb(253,141,60)&colorB=rgb(90,174,97)" alt="P1-medium" style="vertical-align: text-top;"/> Export map as a gif
-    <img src="https://img.shields.io/badge/-not_started-lightgrey.svg?style=flat-square" alt="large" style="vertical-align: text-top;"/>
+* #### Export map as a gif | ![P1 medium][p1-medium]![not started][not-started]
 
     * While time playback is enabled, allow exporting the animation as a gif
 
@@ -228,19 +212,15 @@ For this milestone, we aim to add more functions around exporting and sharing th
 
   We will publish our roadmap and contribution guidelines, add API documentation and a build system to automatically generate the documentation website.
 
-* #### <img src="https://img.shields.io/badge/P0-small-red.svg?style=flat-square&colorA=rgba(177,0,38,0.8)&colorB=rgb(166,216,90)" alt="P0-small" style="vertical-align: text-top;"/> Contribution Guidelines for GitHub community
-    <img src="https://img.shields.io/badge/-delivered-green.svg?style=flat-square" alt="small" style="vertical-align: text-top;"/>
+* #### Contribution Guidelines for GitHub community | ![P0 small][p0-small]![delivered][delivered]
 
     * Publish contribution.md on Github
 
-* #### <img src="https://img.shields.io/badge/P0-small-red.svg?style=flat-square&colorA=rgba(177,0,38,0.8)&colorB=rgb(166,216,90)" alt="P0-small" style="vertical-align: text-top;"/> Publish public roadmap
-    <img src="https://img.shields.io/badge/-delivered-green.svg?style=flat-square" alt="small" style="vertical-align: text-top;"/>
+* #### Publish public roadmap | ![P0 small][p0-small]![delivered][delivered]
 
-* #### <img src="https://img.shields.io/badge/P0-medium-red.svg?style=flat-square&colorA=rgba(177,0,38,0.8)&colorB=rgb(90,174,97)" alt="P0-medium" style="vertical-align: text-top;"/> Add Q&A and best practices
-    <img src="https://img.shields.io/badge/-not_started-lightgrey.svg?style=flat-square" alt="large" style="vertical-align: text-top;"/>
+* #### Add Q&A and best practices | ![P0 medium][p0-medium]![not started][not-started]
 
-* #### <img src="https://img.shields.io/badge/P0-medium-red.svg?style=flat-square&colorA=rgba(177,0,38,0.8)&colorB=rgb(90,174,97)" alt="P0-medium" style="vertical-align: text-top;"/> Add API Documentations
-    <img src="https://img.shields.io/badge/-in_progress-blue.svg?style=flat-square" alt="medium" style="vertical-align: text-top;"/> | [**RFC**](https://github.com/uber/kepler.gl/issues/325)
+* #### Add API Documentations | [**RFC**](https://github.com/uber/kepler.gl/issues/325) | ![P0 medium][p0-medium]![in progress][in-progress]
 
     * Write API Documentations on how to use the framework
 
@@ -252,8 +232,7 @@ For this milestone, we aim to add more functions around exporting and sharing th
 
 Many users compare kepler.gl to Carto or ArcGIS.  Both apps offer extensive geospatial data operations such as buffering, clipping, aggregating by Geo. For this milestone, we will start adding basic geo operations to kepler.gl including free draw, filter by geometry, connect points to create path and aggregation by geo polygon.
 
-* #### <img src="https://img.shields.io/badge/P0-large-red.svg?style=flat-square&colorA=rgba(177,0,38,0.8)&colorB=rgba(1,102,94,0.9)" alt="P0-large" style="vertical-align: text-top;"/> Allow drawing on map to create paths and polygons
-    <img src="https://img.shields.io/badge/-not_started-lightgrey.svg?style=flat-square" alt="large" style="vertical-align: text-top;"/>
+* #### Allow drawing on map to create paths and polygons | ![P0 large][p0-large]![not started][not-started]
 
   ![Free Draw](https://d1a3f4spazzrp4.cloudfront.net/kepler.gl/wiki/roadmap/free_draw.png)
 
@@ -263,8 +242,7 @@ Many users compare kepler.gl to Carto or ArcGIS.  Both apps offer extensive geos
 
     * In the drawing UI, allow a user to select layers to be filtered by the new geometry
 
-* #### <img src="https://img.shields.io/badge/P0-large-red.svg?style=flat-square&colorA=rgba(177,0,38,0.8)&colorB=rgba(1,102,94,0.9)" alt="P0-large" style="vertical-align: text-top;"/> Allow filtering by geo boundaries
-    <img src="https://img.shields.io/badge/-not_started-lightgrey.svg?style=flat-square" alt="large" style="vertical-align: text-top;"/>
+* #### Allow filtering by geo boundaries | ![P0 large][p0-large]![not started][not-started]
 
     * Allow an option to ‘filter points by polygon’ in point layer, select polygons inside a Geojson layer or a polygon drew by the user to filter by.
 
@@ -272,20 +250,17 @@ Many users compare kepler.gl to Carto or ArcGIS.  Both apps offer extensive geos
 
     * Allow an option to filter arcs/lines by whether it begins or end inside the polygon.
 
-* #### <img src="https://img.shields.io/badge/P1-large-red.svg?style=flat-square&colorA=rgb(253,141,60)&colorB=rgba(1,102,94,0.9)" alt="P1-large" style="vertical-align: text-top;"/> Able to highlight an area
-    <img src="https://img.shields.io/badge/-not_started-lightgrey.svg?style=flat-square" alt="large" style="vertical-align: text-top;"/>
+* #### Able to highlight an area | ![P1 large][p1-large]![not started][not-started]
 
     * After a user draws a polygon on the map, allow selection of layers to highlight features contained by that polygon.
 
-* #### <img src="https://img.shields.io/badge/P1-medium-red.svg?style=flat-square&colorA=rgb(253,141,60)&colorB=rgb(90,174,97)" alt="P1-medium" style="vertical-align: text-top;"/> Allow connecting points based on sequence
-    <img src="https://img.shields.io/badge/-not_started-lightgrey.svg?style=flat-square" alt="large" style="vertical-align: text-top;"/>
+* #### Allow connecting points based on sequence | ![P1 medium][p1-medium]![not started][not-started]
 
     * Allow selection of a unique identifier (uuid, name, etc.) and a sequence indicator (timestamp, index) to join points into a collection of paths.
 
     * Create a new layer with the created paths
 
-* #### <img src="https://img.shields.io/badge/P0-large-red.svg?style=flat-square&colorA=rgba(177,0,38,0.8)&colorB=rgba(1,102,94,0.9)" alt="P0-large" style="vertical-align: text-top;"/> Aggregate points by geo-boundaries
-    <img src="https://img.shields.io/badge/-not_started-lightgrey.svg?style=flat-square" alt="large" style="vertical-align: text-top;"/>
+* #### Aggregate points by geo-boundaries | ![P0 large][p0-large]![not started][not-started]
 
   ![Aggregate points by Geo](https://d1a3f4spazzrp4.cloudfront.net/kepler.gl/wiki/roadmap/geo_aggregate.png)
 
@@ -299,8 +274,7 @@ Many users compare kepler.gl to Carto or ArcGIS.  Both apps offer extensive geos
 
 Besides layers with basic primitives, we are invested in bringing more advanced geo-visualization layer types into kepler.gl including edge bundling, arrows, and traffic animation. Each of which is proven to be effective in visualizing origin-destination tuples, movement flows and usually takes days of coding by an expert visualization engineer.
 
-* #### <img src="https://img.shields.io/badge/P0-small-red.svg?style=flat-square&colorA=rgba(177,0,38,0.8)&colorB=rgb(166,216,90)" alt="P0-small" style="vertical-align: text-top;"/> H3 aggregation in hexbin layer
-    <img src="https://img.shields.io/badge/-not_started-lightgrey.svg?style=flat-square" alt="large" style="vertical-align: text-top;"/>
+* #### H3 aggregation in hexbin layer | ![P0 small][p0-small]![not started][not-started]
 
     *  Allow h3 aggregation in hexbin layer
 
@@ -308,8 +282,7 @@ Besides layers with basic primitives, we are invested in bringing more advanced 
 
     * Allow download aggregation results
 
-* #### <img src="https://img.shields.io/badge/P0-medium-red.svg?style=flat-square&colorA=rgba(177,0,38,0.8)&colorB=rgb(90,174,97)" alt="P0-medium" style="vertical-align: text-top;"/> Add edge bundling layer
-    <img src="https://img.shields.io/badge/-not_started-lightgrey.svg?style=flat-square" alt="large" style="vertical-align: text-top;"/>
+* #### Add edge bundling layer | ![P0 medium][p0-medium]![not started][not-started]
 
   Arcs and lines are important visual primitives to encode origin-destination visualizations. However, when data gets too large, these visualizations can become unreadable, hiding away underlying patterns. Edge-bundling has been used to reduce visual clutter. To enhance the arc and line layer, we will use the [Multilevel Agglomerative Edge Bundling ](http://yifanhu.net/PUB/edge_bundling.pdf)method presented in [this paper](http://yifanhu.net/PUB/edge_bundling.pdf). Based on the javascript implementation in [mingle](https://github.com/philogb/mingle).
 
@@ -319,8 +292,7 @@ Besides layers with basic primitives, we are invested in bringing more advanced 
 
     * Add curve and delta slider to control bundle results
 
-* #### <img src="https://img.shields.io/badge/P1-small-red.svg?style=flat-square&colorA=rgb(253,141,60)&colorB=rgb(166,216,90)" alt="P1-small" style="vertical-align: text-top;"/> Add Arrow layer
-    <img src="https://img.shields.io/badge/-not_started-lightgrey.svg?style=flat-square" alt="large" style="vertical-align: text-top;"/>
+* #### Add Arrow layer | ![P1 small][p1-small]![not started][not-started]
 
   Add arrows to indicate directions. Arrow can be added to arc and line layer or as a separate layer type.
 
@@ -330,8 +302,7 @@ Besides layers with basic primitives, we are invested in bringing more advanced 
 
     * Add a arow layer which takes origin lat, origin lng and azimuth as inputs for its primitives.
 
-* #### <img src="https://img.shields.io/badge/P1-medium-red.svg?style=flat-square&colorA=rgb(253,141,60)&colorB=rgb(90,174,97)" alt="P1-medium" style="vertical-align: text-top;"/> Add traffic animation layer
-    <img src="https://img.shields.io/badge/-not_started-lightgrey.svg?style=flat-square" alt="large" style="vertical-align: text-top;"/>
+* #### Add traffic animation layer | ![P1 medium][p1-medium]![not started][not-started]
 
   Deck.gl trip layer is probably the most popular layer so far. To support trip animation in kepler.gl, we will add a trip layer into it and allow customize animation.
 
@@ -351,15 +322,13 @@ We will improve the usability of layers, filters, and interactions based on freq
 
 ### Layer
 
-* #### <img src="https://img.shields.io/badge/P0-medium-red.svg?style=flat-square&colorA=rgba(177,0,38,0.8)&colorB=rgb(90,174,97)" alt="P0-medium" style="vertical-align: text-top;"/> Allow layer annotations
-    <img src="https://img.shields.io/badge/-not_started-lightgrey.svg?style=flat-square" alt="large" style="vertical-align: text-top;"/>
+* #### Allow layer annotations | ![P0 medium][p0-medium]![not started][not-started]
 
     * Allow adding annotations to polygon layer, at the centroid
 
     * Allow marking freely on a layer to add annotations
 
-* #### <img src="https://img.shields.io/badge/P0-small-red.svg?style=flat-square&colorA=rgba(177,0,38,0.8)&colorB=rgb(166,216,90)" alt="P0-small" style="vertical-align: text-top;"/> Customize color scale and palette
-    <img src="https://img.shields.io/badge/-not_started-lightgrey.svg?style=flat-square" alt="large" style="vertical-align: text-top;"/>
+* #### Customize color scale and palette | ![P0 small][p0-small]![not started][not-started]
 
   ![Enter Custom Palatte](https://d1a3f4spazzrp4.cloudfront.net/kepler.gl/wiki/roadmap/custom_palatte.png)
 
@@ -369,21 +338,17 @@ We will improve the usability of layers, filters, and interactions based on freq
 
     * Allow inputting custom color palette
 
-* #### <img src="https://img.shields.io/badge/P1-small-red.svg?style=flat-square&colorA=rgb(253,141,60)&colorB=rgb(166,216,90)" alt="P1-small" style="vertical-align: text-top;"/> Allow opacity by value
-    <img src="https://img.shields.io/badge/-not_started-lightgrey.svg?style=flat-square" alt="large" style="vertical-align: text-top;"/>
+* #### Allow opacity by value | ![P1 small][p1-small]![not started][not-started]
 
-* #### <img src="https://img.shields.io/badge/P1-small-red.svg?style=flat-square&colorA=rgb(253,141,60)&colorB=rgb(166,216,90)" alt="P1-small" style="vertical-align: text-top;"/> Allow duplicating a layer
-    <img src="https://img.shields.io/badge/-not_started-lightgrey.svg?style=flat-square" alt="large" style="vertical-align: text-top;"/>
+* #### Allow duplicating a layer | ![P1 small][p1-small]![not started][not-started]
 
 ### Filter
 
-* #### <img src="https://img.shields.io/badge/P1-medium-red.svg?style=flat-square&colorA=rgb(253,141,60)&colorB=rgb(90,174,97)" alt="P1-medium" style="vertical-align: text-top;"/> Allow playback on other filter types
-    <img src="https://img.shields.io/badge/-not_started-lightgrey.svg?style=flat-square" alt="large" style="vertical-align: text-top;"/>
+* #### Allow playback on other filter types | ![P1 medium][p1-medium]![not started][not-started]
 
     * Add playback on range slider
 
-* #### <img src="https://img.shields.io/badge/P1-large-red.svg?style=flat-square&colorA=rgb(253,141,60)&colorB=rgba(1,102,94,0.9)" alt="P1-large" style="vertical-align: text-top;"/> Allow filter per layer
-    <img src="https://img.shields.io/badge/-not_started-lightgrey.svg?style=flat-square" alt="large" style="vertical-align: text-top;"/>
+* #### Allow filter per layer | ![P1 large][p1-large]![not started][not-started]
 
     * Allow applying filters to all layers or selected layers
 
@@ -391,15 +356,13 @@ We will improve the usability of layers, filters, and interactions based on freq
 
 ### Interaction
 
-* #### <img src="https://img.shields.io/badge/P2-small-red.svg?style=flat-square&colorA=rgb(254,217,118)&colorB=rgb(166,216,90)" alt="P2-small" style="vertical-align: text-top;"/> More tooltip settings
-    <img src="https://img.shields.io/badge/-not_started-lightgrey.svg?style=flat-square" alt="large" style="vertical-align: text-top;"/>
+* #### More tooltip settings | ![P2 small][p2-small]![not started][not-started]
 
     * Allow customize tooltip order
 
     * Allow customize tooltip based on layer
 
-* #### <img src="https://img.shields.io/badge/P1-small-red.svg?style=flat-square&colorA=rgb(253,141,60)&colorB=rgb(166,216,90)" alt="P1-small" style="vertical-align: text-top;"/> More Brushing settings
-    <img src="https://img.shields.io/badge/-not_started-lightgrey.svg?style=flat-square" alt="large" style="vertical-align: text-top;"/>
+* #### More Brushing settings | ![P1 small][p1-small]![not started][not-started]
 
     * Allow select brush of origin or / target
 
@@ -407,8 +370,7 @@ We will improve the usability of layers, filters, and interactions based on freq
 
 ### Base Map
 
-* #### <img src="https://img.shields.io/badge/P1-medium-red.svg?style=flat-square&colorA=rgb(253,141,60)&colorB=rgb(90,174,97)" alt="P1-medium" style="vertical-align: text-top;"/> Allow loading base map tiles from a custom tile server
-    <img src="https://img.shields.io/badge/-not_started-lightgrey.svg?style=flat-square" alt="large" style="vertical-align: text-top;"/>
+* #### Allow loading base map tiles from a custom tile server | ![P1 medium][p1-medium]![not started][not-started]
 
     * Allow a user to upload a Mapbox style J (with links to custom tile server)
 
@@ -416,16 +378,13 @@ We will improve the usability of layers, filters, and interactions based on freq
 
 ### Framework
 
-* #### <img src="https://img.shields.io/badge/P1-small-red.svg?style=flat-square&colorA=rgb(253,141,60)&colorB=rgb(166,216,90)" alt="P1-small" style="vertical-align: text-top;"/> Export data util functions
-    <img src="https://img.shields.io/badge/-not_started-lightgrey.svg?style=flat-square" alt="large" style="vertical-align: text-top;"/>
+* #### Export data util functions | ![P1 small][p1-small]![not started][not-started]
 
-* #### <img src="https://img.shields.io/badge/P1-small-red.svg?style=flat-square&colorA=rgb(253,141,60)&colorB=rgb(166,216,90)" alt="P1-small" style="vertical-align: text-top;"/> Allow UI customization
-    <img src="https://img.shields.io/badge/-not_started-lightgrey.svg?style=flat-square" alt="large" style="vertical-align: text-top;"/>
+* #### Allow UI customization | ![P1 small][p1-small]![not started][not-started]
 
     * Allow config ui-state to customize the UI (e.g. hiding certain panels)
 
-* #### <img src="https://img.shields.io/badge/P0-medium-red.svg?style=flat-square&colorA=rgba(177,0,38,0.8)&colorB=rgb(90,174,97)" alt="P0-medium" style="vertical-align: text-top;"/> Provide backend connector
-    <img src="https://img.shields.io/badge/-not_started-lightgrey.svg?style=flat-square" alt="large" style="vertical-align: text-top;"/>
+* #### Provide backend connector | ![P0 medium][p0-medium]![not started][not-started]
 
 ## Milestone 4. Data Integration
 
@@ -433,29 +392,25 @@ Kepler.gl’s drag and drop CSV/JSON upload is easy and intuitive, however, user
 
 ### File Upload
 
-* #### <img src="https://img.shields.io/badge/P1-medium-red.svg?style=flat-square&colorA=rgb(253,141,60)&colorB=rgb(90,174,97)" alt="P1-medium" style="vertical-align: text-top;"/> Increase upload dataset limit
-    <img src="https://img.shields.io/badge/-not_started-lightgrey.svg?style=flat-square" alt="large" style="vertical-align: text-top;"/>
+* #### Increase upload dataset limit | ![P1 medium][p1-medium]![not started][not-started]
 
     * Upload file larger than 250 MB using the binary buffer
 
     * Re-construct string or JSON from the binary buffer
 
-* #### <img src="https://img.shields.io/badge/P0-medium-red.svg?style=flat-square&colorA=rgba(177,0,38,0.8)&colorB=rgb(90,174,97)" alt="P0-medium" style="vertical-align: text-top;"/> Support shapefile
-    <img src="https://img.shields.io/badge/-not_started-lightgrey.svg?style=flat-square" alt="large" style="vertical-align: text-top;"/>
+* #### Support shapefile | ![P0 medium][p0-medium]![not started][not-started]
 
     * Allow drag & drop shapefiles (multiple file types)
 
     * Config shapefile into kepler.gl data format
 
-* #### <img src="https://img.shields.io/badge/P0-medium-red.svg?style=flat-square&colorA=rgba(177,0,38,0.8)&colorB=rgb(90,174,97)" alt="P0-medium" style="vertical-align: text-top;"/> Support vector tile
-    <img src="https://img.shields.io/badge/-not_started-lightgrey.svg?style=flat-square" alt="large" style="vertical-align: text-top;"/>
+* #### Support vector tile | ![P0 medium][p0-medium]![not started][not-started]
 
     * Allow drag & drop vector tile
 
     * Config vector tile into kepler.gl data format
 
-* #### <img src="https://img.shields.io/badge/P0-medium-red.svg?style=flat-square&colorA=rgba(177,0,38,0.8)&colorB=rgb(90,174,97)" alt="P0-medium" style="vertical-align: text-top;"/> Support KML
-    <img src="https://img.shields.io/badge/-not_started-lightgrey.svg?style=flat-square" alt="large" style="vertical-align: text-top;"/>
+* #### Support KML | ![P0 medium][p0-medium]![not started][not-started]
 
     * Allow drag & drop KML
 
@@ -463,15 +418,13 @@ Kepler.gl’s drag and drop CSV/JSON upload is easy and intuitive, however, user
 
 ### Data Manipulation
 
-* #### <img src="https://img.shields.io/badge/P0-medium-red.svg?style=flat-square&colorA=rgba(177,0,38,0.8)&colorB=rgb(90,174,97)" alt="P0-medium" style="vertical-align: text-top;"/> Allow spatial joining
-    <img src="https://img.shields.io/badge/-not_started-lightgrey.svg?style=flat-square" alt="large" style="vertical-align: text-top;"/>
+* #### Allow spatial joining | ![P0 medium][p0-medium]![not started][not-started]
 
     * Add joining algorithm based on different joining types (left, right, inner, outer)
 
     * Add UI to select features and unique columns to be joined on
 
-* #### <img src="https://img.shields.io/badge/P1-medium-red.svg?style=flat-square&colorA=rgb(253,141,60)&colorB=rgb(90,174,97)" alt="P1-medium" style="vertical-align: text-top;"/> Allow editing data types
-    <img src="https://img.shields.io/badge/-not_started-lightgrey.svg?style=flat-square" alt="large" style="vertical-align: text-top;"/>
+* #### Allow editing data types | ![P1 medium][p1-medium]![not started][not-started]
 
     * Add UI to the data table to allow re-assign data type
 
@@ -479,15 +432,13 @@ Kepler.gl’s drag and drop CSV/JSON upload is easy and intuitive, however, user
 
 ### Location Data Integration
 
-* #### <img src="https://img.shields.io/badge/P0-medium-red.svg?style=flat-square&colorA=rgba(177,0,38,0.8)&colorB=rgb(90,174,97)" alt="P0-medium" style="vertical-align: text-top;"/> Load spatial data using 3rd party API
-    <img src="https://img.shields.io/badge/-not_started-lightgrey.svg?style=flat-square" alt="large" style="vertical-align: text-top;"/>
+* #### Load spatial data using 3rd party API | ![P0 medium][p0-medium]![not started][not-started]
 
     * Geocoding with Google API
 
     * Routing with OSRM
 
-* #### <img src="https://img.shields.io/badge/P1-medium-red.svg?style=flat-square&colorA=rgb(253,141,60)&colorB=rgb(90,174,97)" alt="P1-medium" style="vertical-align: text-top;"/> Read Movement data
-
+* #### Read Movement data | ![P1 medium][p1-medium]![not started][not-started]
 # Backlogs
 
 ### File upload
@@ -528,3 +479,19 @@ Kepler.gl’s drag and drop CSV/JSON upload is easy and intuitive, however, user
 [20]: #data-manipulation
 [21]: #location-data-integration
 [22]: #backlogs
+
+[not-started]: https://img.shields.io/badge/-not_started-lightgrey.svg?style=flat-square "Not Started"
+[in-progress]: https://img.shields.io/badge/-in_progress-blue.svg?style=flat-square "In Progress"
+[delivered]: https://img.shields.io/badge/-delivered-green.svg?style=flat-square " Delievered"
+
+[p0-large]: https://img.shields.io/badge/P0-large-red.svg?style=flat-square&colorA=rgba(177,0,38,0.8)&colorB=rgb(90,174,97) "P0-Large"
+[p0-medium]: https://img.shields.io/badge/P0-medium-red.svg?style=flat-square&colorA=rgba(177,0,38,0.8)&colorB=rgb(90,174,97) "P0-Medium"
+[p0-small]: https://img.shields.io/badge/P0-small-red.svg?style=flat-square&colorA=rgba(177,0,38,0.8)&colorB=rgb(166,216,90) "P0-Small"
+
+[p1-large]: https://img.shields.io/badge/P1-large-red.svg?style=flat-square&colorA=rgb(253,141,60)&colorB=rgba(1,102,94,0.9) "P1-large"
+[p1-medium]: https://img.shields.io/badge/P1-medium-red.svg?style=flat-square&colorA=rgb(253,141,60)&colorB=rgb(90,174,97) "P1-Medium"
+[p1-small]: https://img.shields.io/badge/P1-small-red.svg?style=flat-square&colorA=rgb(253,141,60)&colorB=rgb(166,216,90) "P1-Small"
+
+[p2-large]: https://img.shields.io/badge/P2-large-red.svg?style=flat-square&colorA=rgb(254,217,118)&colorB=rgba(1,102,94,0.9) "P1-large"
+[p2-medium]: https://img.shields.io/badge/P2-medium-red.svg?style=flat-square&colorA=rgb(254,217,118)&colorB=rgb(90,174,97) "P2-Medium"
+[p2-small]: https://img.shields.io/badge/P2-small-red.svg?style=flat-square&colorA=rgb(254,217,118)&colorB=rgb(166,216,90) "P2-Small"
