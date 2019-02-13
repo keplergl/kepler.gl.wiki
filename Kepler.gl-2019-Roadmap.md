@@ -11,65 +11,65 @@
 -   [Features][4]
     - [Milestone 1. Performance and Ubiquitous][5]
         - [Performance Improvement][6]
-            - [GPU data filtering integration](#-gpu-data-filtering-integration)
-            - [GPU aggregation layer integration](#-gpu-aggregation-layer-integration)
+            - [GPU data filtering integration](#gpu-data-filtering-integration)
+            - [GPU aggregation layer integration](#gpu-aggregation-layer-integration)
         - [Easy Sharing and Embedding][7]
-            - [Better image export](#-better-image-export)
-            - [Save / share map via URL](#-save--share-map-via-url)
-            - [Load data directly from an URL](#-load-data-directly-from-an-url)
-            - [Publish kepler.gl to cdn](#-publish-keplergl-to-cdn)
-            - [kepler.gl for jupyter notebook](#-keplergl-for-jupyter-notebook)
-            - [Embed an interactive map as HTML](#-embed-an-interactive-map-as-html)
-            - [Share directly to social media](#-share-directly-to-social-media)
-            - [Export map as a video](#-export-map-as-a-video)
-            - [Export map as a gif](#-export-map-as-a-gif)
+            - [Better image export](#better-image-export)
+            - [Save / share map via URL](#save--share-map-via-url--rfc--)
+            - [Load data directly from an URL](#load-data-directly-from-an-url)
+            - [Publish kepler.gl to cdn](#publish-keplergl-to-cdn)
+            - [kepler.gl for jupyter notebook](#keplergl-for-jupyter-notebook)
+            - [Embed an interactive map as HTML](#embed-an-interactive-map-as-html)
+            - [Share directly to social media](#share-directly-to-social-media)
+            - [Export map as a video](#export-map-as-a-video)
+            - [Export map as a gif](#export-map-as-a-gif)
         - [Documentation][8]
-            - [Contribution Guidelines for GitHub community](#-contribution-guidelines-for-github-community)
-            - [Publish public roadmap](#-publish-public-roadmap)
-            - [Add Q&A and best practices](#-add-qa-and-best-practices)
-            - [Add API Documentations](#-add-api-documentations)
+            - [Contribution Guidelines for GitHub community](#contribution-guidelines-for-github-community)
+            - [Publish public roadmap](#publish-public-roadmap)
+            - [Add Q&A and best practices](#add-qa-and-best-practices)
+            - [Add API Documentations](#add-api-documentations)
     - [Milestone 2. Advancing Geo-analytics][9]
         - [Geo Operations][10]
-            - [Allow drawing on map to create paths and polygons](#-allow-drawing-on-map-to-create-paths-and-polygons)
-            - [Allow filtering by geo boundaries](#-allow-filtering-by-geo-boundaries)
-            - [Able to highlight an area](#-able-to-highlight-an-area)
-            - [Allow connecting points based on sequence](#-allow-connecting-points-based-on-sequence)
-            - [Aggregate points by geo-boundaries](#-aggregate-points-by-geo-boundaries)
+            - [Allow drawing on map to create paths and polygons](#allow-drawing-on-map-to-create-paths-and-polygons)
+            - [Allow filtering by geo boundaries](#allow-filtering-by-geo-boundaries)
+            - [Able to highlight an area](#able-to-highlight-an-area)
+            - [Allow connecting points based on sequence](#allow-connecting-points-based-on-sequence)
+            - [Aggregate points by geo-boundaries](#aggregate-points-by-geo-boundaries)
         - [Advanced Layers][11]
-            - [H3 aggregation in hexbin layer](#-h3-aggregation-in-hexbin-layer)
-            - [Add edge bundling layer](#-add-edge-bundling-layer)
-            - [Add Arrow layer](#-add-arrow-layer)
-            - [Add traffic animation layer](#-add-traffic-animation-layer)
+            - [H3 aggregation in hexbin layer](#h3-aggregation-in-hexbin-layer)
+            - [Add edge bundling layer](#add-edge-bundling-layer)
+            - [Add Arrow layer](#add-arrow-layer)
+            - [Add traffic animation layer](#add-traffic-animation-layer)
     - [Milestone 3. Improving Usability][12]
         - [Layer][13]
-            - [Allow layer annotations](#-allow-layer-annotations)
-            - [Customize color scale and palette](#-customize-color-scale-and-palette)
-            - [Allow opacity by value](#-allow-opacity-by-value)
-            - [Allow duplicating a layer](#-allow-duplicating-a-layer)
+            - [Allow layer annotations](#allow-layer-annotations)
+            - [Customize color scale and palette](#customize-color-scale-and-palette)
+            - [Allow opacity by value](#allow-opacity-by-value)
+            - [Allow duplicating a layer](#allow-duplicating-a-layer)
         - [Filter][14]
-            - [Allow playback on other filter types](#-allow-playback-on-other-filter-types)
-            - [Allow filter per layer](#-allow-filter-per-layer)
+            - [Allow playback on other filter types](#allow-playback-on-other-filter-types)
+            - [Allow filter per layer](#allow-filter-per-layer)
         - [Interaction][15]
-            - [More tooltip settings](#-more-tooltip-settings)
-            - [More Brushing settings](#-more-brushing-settings)
+            - [More tooltip settings](#more-tooltip-settings)
+            - [More Brushing settings](#more-brushing-settings)
         - [Base Map][16]
-            - [Allow loading base map tiles from a custom tile server](#-allow-loading-base-map-tiles-from-a-custom-tile-server)
+            - [Allow loading base map tiles from a custom tile server](#allow-loading-base-map-tiles-from-a-custom-tile-server)
         - [Framework][17]
-            - [Export data util functions](#-export-data-util-functions)
-            - [Allow UI customization](#-allow-ui-customization)
-            - [Provide backend connector](#-provide-backend-connector)
+            - [Export data util functions](#export-data-util-functions)
+            - [Allow UI customization](#allow-ui-customization)
+            - [Provide backend connector](#provide-backend-connector)
     - [Milestone 4. Data Integration][18]
         - [File Upload][19]
-            - [Increase upload dataset limit](#-increase-upload-dataset-limit)
-            - [Support shapefile](#-support-shapefile)
-            - [Support vector tile](#-support-vector-tile)
-            - [Support KML](#-support-kml)
+            - [Increase upload dataset limit](#increase-upload-dataset-limit)
+            - [Support shapefile](#support-shapefile)
+            - [Support vector tile](#support-vector-tile)
+            - [Support KML](#support-kml)
         - [Data Manipulation][20]
-            - [Allow spatial joining](#-allow-spatial-joining)
-            - [Allow editing data types](#-allow-editing-data-types)
+            - [Allow spatial joining](#allow-spatial-joining)
+            - [Allow editing data types](#allow-editing-data-types)
         - [Location Data Integration][21]
-            - [Load spatial data using 3rd party API](#-load-spatial-data-using-3rd-party-api)
-            - [Read Movement data](#-read-movement-data)
+            - [Load spatial data using 3rd party API](#load-spatial-data-using-3rd-party-api)
+            - [Read Movement data](#read-movement-data)
 -   [Backlogs][22]
 
 
