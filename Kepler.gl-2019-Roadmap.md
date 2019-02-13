@@ -11,15 +11,15 @@
 -   [Features][4]
     - [Milestone 1. Performance and Ubiquitous][5]
         - [Performance Improvement][6]
-            - [GPU data filtering integration](#gpu-data-filtering-integration)
-            - [GPU aggregation layer integration](#gpu-aggregation-layer-integration)
+            - [GPU data filtering integration](#gpu-data-filtering-integration--rfc--)
+            - [GPU aggregation layer integration](#gpu-aggregation-layer-integration--rfc--)
         - [Easy Sharing and Embedding][7]
-            - [Better image export](#better-image-export)
+            - [Better image export](#better-image-export--rfc--)
             - [Save / share map via URL](#save--share-map-via-url--rfc--)
-            - [Load data directly from an URL](#load-data-directly-from-an-url)
-            - [Publish kepler.gl to cdn](#publish-keplergl-to-cdn)
-            - [kepler.gl for jupyter notebook](#keplergl-for-jupyter-notebook)
-            - [Embed an interactive map as HTML](#embed-an-interactive-map-as-html)
+            - [Load data directly from an URL](#load-data-directly-from-an-url--rfc--)
+            - [Publish kepler.gl to cdn](#publish-keplergl-to-cdn--rfc--)
+            - [kepler.gl for jupyter notebook](#keplergl-for-jupyter-notebook--rfc--)
+            - [Embed an interactive map as HTML](#embed-an-interactive-map-as-html--rfc--)
             - [Share directly to social media](#share-directly-to-social-media)
             - [Export map as a video](#export-map-as-a-video)
             - [Export map as a gif](#export-map-as-a-gif)
