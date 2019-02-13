@@ -27,7 +27,7 @@
             - [Contribution Guidelines for GitHub community](#contribution-guidelines-for-github-community)
             - [Publish public roadmap](#publish-public-roadmap)
             - [Add Q&A and best practices](#add-qa-and-best-practices)
-            - [Add API Documentations](#add-api-documentations)
+            - [Add API Documentations](#add-api-documentations--rfc--)
     - [Milestone 2. Advancing Geo-analytics][9]
         - [Geo Operations][10]
             - [Allow drawing on map to create paths and polygons](#allow-drawing-on-map-to-create-paths-and-polygons)
