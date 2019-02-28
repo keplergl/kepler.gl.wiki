@@ -186,7 +186,7 @@ For this milestone, we aim to add more functions around exporting and sharing th
 
     -   In the demo app, we will allow export the current map as a single HTML with links to js in CDN. User has options to either hydrate data and config into the sample or export data/config as a separate JSON file.
 
--   #### Share directly to social media | [**RFC**](https://api.github.com/repos/heshan0131/kepler.gl/issues/10) \| ![P1 medium][p1-medium]![not started][not-started]
+-   #### Share directly to social media | [**RFC**](https://github.com/uber/kepler.gl/issues/383) \| ![P1 medium][p1-medium]![not started][not-started]
 
     -   Save map as a URL
 
@@ -194,11 +194,11 @@ For this milestone, we aim to add more functions around exporting and sharing th
 
     -   Compose a tweet using twitter API
 
--   #### Export map as a video | [**RFC**](<>) \| ![P1 medium][p1-medium]![not started][not-started]
+-   #### Export map as a video | [**RFC**](https://github.com/uber/kepler.gl/issues/384) \| ![P1 medium][p1-medium]![not started][not-started]
 
     -   While time playback is enabled, allow exporting the animation as video sequences. They can be imported into AfterEffects or use FFmpeg to output videos.
 
--   #### Export map as a gif | [**RFC**](<>) \| ![P1 medium][p1-medium]![not started][not-started]
+-   #### Export map as a gif | [**RFC**](https://github.com/uber/kepler.gl/issues/385) \| ![P1 medium][p1-medium]![not started][not-started]
 
     -   While time playback is enabled, allow exporting the animation as a gif
 
@@ -206,13 +206,13 @@ For this milestone, we aim to add more functions around exporting and sharing th
 
   We will publish our roadmap and contribution guidelines, add API documentation and a build system to automatically generate the documentation website.
 
--   #### Contribution Guidelines for GitHub community | [**RFC**](<>) \| ![P0 small][p0-small]![delivered][delivered]
+-   #### Contribution Guidelines for GitHub community | [**RFC**](https://github.com/uber/kepler.gl/issues/386) \| ![P0 small][p0-small]![delivered][delivered]
 
     -   Publish contribution.md on Github
 
--   #### Publish public roadmap | [**RFC**](<>) \| ![P0 small][p0-small]![delivered][delivered]
+-   #### Publish public roadmap | [**RFC**](https://github.com/uber/kepler.gl/issues/387) \| ![P0 small][p0-small]![delivered][delivered]
 
--   #### Add Q&A and best practices | [**RFC**](<>) \| ![P0 medium][p0-medium]![not started][not-started]
+-   #### Add Q&A and best practices | [**RFC**](https://github.com/uber/kepler.gl/issues/388) \| ![P0 medium][p0-medium]![not started][not-started]
 
 -   #### Add API Documentations | [**RFC**](https://github.com/uber/kepler.gl/issues/325) \| ![P0 medium][p0-medium]![in progress][in-progress]
 
@@ -226,7 +226,7 @@ For this milestone, we aim to add more functions around exporting and sharing th
 
 Many users compare kepler.gl to Carto or ArcGIS.  Both apps offer extensive geospatial data operations such as buffering, clipping, aggregating by Geo. For this milestone, we will start adding basic geo operations to kepler.gl including free draw, filter by geometry, connect points to create path and aggregation by geo polygon.
 
--   #### Allow drawing on map to create paths and polygons | [**RFC**](<>) \| ![P0 large][p0-large]![not started][not-started]
+-   #### Allow drawing on map to create paths and polygons | [**RFC**](https://github.com/uber/kepler.gl/issues/389) \| ![P0 large][p0-large]![not started][not-started]
 
     ![Free Draw](https://d1a3f4spazzrp4.cloudfront.net/kepler.gl/wiki/roadmap/free_draw.png)
 
@@ -236,7 +236,7 @@ Many users compare kepler.gl to Carto or ArcGIS.  Both apps offer extensive geos
 
     -   In the drawing UI, allow a user to select layers to be filtered by the new geometry
 
--   #### Allow filtering by geo boundaries | [**RFC**](<>) \| ![P0 large][p0-large]![not started][not-started]
+-   #### Allow filtering by geo boundaries | [**RFC**](https://github.com/uber/kepler.gl/issues/390) \| ![P0 large][p0-large]![not started][not-started]
 
     -   Allow an option to ‘filter points by polygon’ in point layer, select polygons inside a Geojson layer or a polygon drew by the user to filter by.
 
@@ -244,17 +244,17 @@ Many users compare kepler.gl to Carto or ArcGIS.  Both apps offer extensive geos
 
     -   Allow an option to filter arcs/lines by whether it begins or end inside the polygon.
 
--   #### Able to highlight an area | [**RFC**](<>) \| ![P1 large][p1-large]![not started][not-started]
+-   #### Able to highlight an area | [**RFC**](https://github.com/uber/kepler.gl/issues/391) \| ![P1 large][p1-large]![not started][not-started]
 
     -   After a user draws a polygon on the map, allow selection of layers to highlight features contained by that polygon.
 
--   #### Allow connecting points based on sequence | [**RFC**](<>) \| ![P1 medium][p1-medium]![not started][not-started]
+-   #### Allow connecting points based on sequence | [**RFC**](https://github.com/uber/kepler.gl/issues/392) \| ![P1 medium][p1-medium]![not started][not-started]
 
     -   Allow selection of a unique identifier (uuid, name, etc.) and a sequence indicator (timestamp, index) to join points into a collection of paths.
 
     -   Create a new layer with the created paths
 
--   #### Aggregate points by geo-boundaries | [**RFC**](<>) \| ![P0 large][p0-large]![not started][not-started]
+-   #### Aggregate points by geo-boundaries | [**RFC**](https://github.com/uber/kepler.gl/issues/393) \| ![P0 large][p0-large]![not started][not-started]
 
     ![Aggregate points by Geo](https://d1a3f4spazzrp4.cloudfront.net/kepler.gl/wiki/roadmap/geo_aggregate.png)
 
@@ -268,7 +268,7 @@ Many users compare kepler.gl to Carto or ArcGIS.  Both apps offer extensive geos
 
 Besides layers with basic primitives, we are invested in bringing more advanced geo-visualization layer types into kepler.gl including edge bundling, arrows, and traffic animation. Each of which is proven to be effective in visualizing origin-destination tuples, movement flows and usually takes days of coding by an expert visualization engineer.
 
--   #### H3 aggregation in hexbin layer | [**RFC**](<>) \| ![P0 small][p0-small]![not started][not-started]
+-   #### H3 aggregation in hexbin layer | [**RFC**](https://github.com/uber/kepler.gl/issues/394) \| ![P0 small][p0-small]![not started][not-started]
 
     -   Allow h3 aggregation in hexbin layer
 
@@ -276,7 +276,7 @@ Besides layers with basic primitives, we are invested in bringing more advanced 
 
     -   Allow download aggregation results
 
--   #### Add edge bundling layer | [**RFC**](<>) \| ![P0 medium][p0-medium]![not started][not-started]
+-   #### Add edge bundling layer | [**RFC**](https://github.com/uber/kepler.gl/issues/395) \| ![P0 medium][p0-medium]![not started][not-started]
 
     Arcs and lines are important visual primitives to encode origin-destination visualizations. However, when data gets too large, these visualizations can become unreadable, hiding away underlying patterns. Edge-bundling has been used to reduce visual clutter. To enhance the arc and line layer, we will use the [Multilevel Agglomerative Edge Bundling ](http://yifanhu.net/PUB/edge_bundling.pdf)method presented in [this paper](http://yifanhu.net/PUB/edge_bundling.pdf). Based on the javascript implementation in [mingle](https://github.com/philogb/mingle).
 
@@ -286,7 +286,7 @@ Besides layers with basic primitives, we are invested in bringing more advanced 
 
     -   Add curve and delta slider to control bundle results
 
--   #### Add Arrow layer | [**RFC**](<>) \| ![P1 small][p1-small]![not started][not-started]
+-   #### Add Arrow layer | [**RFC**](https://github.com/uber/kepler.gl/issues/396) \| ![P1 small][p1-small]![not started][not-started]
 
     Add arrows to indicate directions. Arrow can be added to arc and line layer or as a separate layer type.
 
@@ -296,7 +296,7 @@ Besides layers with basic primitives, we are invested in bringing more advanced 
 
     -   Add a arow layer which takes origin lat, origin lng and azimuth as inputs for its primitives.
 
--   #### Add traffic animation layer | [**RFC**](<>) \| ![P1 medium][p1-medium]![not started][not-started]
+-   #### Add traffic animation layer | [**RFC**](https://github.com/uber/kepler.gl/issues/397) \| ![P1 medium][p1-medium]![not started][not-started]
 
     Deck.gl trip layer is probably the most popular layer so far. To support trip animation in kepler.gl, we will add a trip layer into it and allow customize animation.
 
@@ -316,13 +316,13 @@ We will improve the usability of layers, filters, and interactions based on freq
 
 ### Layer
 
--   #### Allow layer annotations | [**RFC**](<>) \| ![P0 medium][p0-medium]![not started][not-started]
+-   #### Allow layer annotations | [**RFC**](https://github.com/uber/kepler.gl/issues/398) \| ![P0 medium][p0-medium]![not started][not-started]
 
     -   Allow adding annotations to polygon layer, at the centroid
 
     -   Allow marking freely on a layer to add annotations
 
--   #### Customize color scale and palette | [**RFC**](<>) \| ![P0 small][p0-small]![not started][not-started]
+-   #### Customize color scale and palette | [**RFC**](https://github.com/uber/kepler.gl/issues/399) \| ![P0 small][p0-small]![not started][not-started]
 
     ![Enter Custom Palatte](https://d1a3f4spazzrp4.cloudfront.net/kepler.gl/wiki/roadmap/custom_palatte.png)
 
@@ -332,17 +332,17 @@ We will improve the usability of layers, filters, and interactions based on freq
 
     -   Allow inputting custom color palette
 
--   #### Allow opacity by value | [**RFC**](<>) \| ![P1 small][p1-small]![not started][not-started]
+-   #### Allow opacity by value | [**RFC**](https://github.com/uber/kepler.gl/issues/400) \| ![P1 small][p1-small]![not started][not-started]
 
--   #### Allow duplicating a layer | [**RFC**](<>) \| ![P1 small][p1-small]![not started][not-started]
+-   #### Allow duplicating a layer | [**RFC**](https://github.com/uber/kepler.gl/issues/401) \| ![P1 small][p1-small]![not started][not-started]
 
 ### Filter
 
--   #### Allow playback on other filter types | [**RFC**](<>) \| ![P1 medium][p1-medium]![not started][not-started]
+-   #### Allow playback on other filter types | [**RFC**](https://github.com/uber/kepler.gl/issues/402) \| ![P1 medium][p1-medium]![not started][not-started]
 
     -   Add playback on range slider
 
--   #### Allow filter per layer | [**RFC**](<>) \| ![P1 large][p1-large]![not started][not-started]
+-   #### Allow filter per layer | [**RFC**](https://github.com/uber/kepler.gl/issues/403) \| ![P1 large][p1-large]![not started][not-started]
 
     -   Allow applying filters to all layers or selected layers
 
@@ -350,13 +350,13 @@ We will improve the usability of layers, filters, and interactions based on freq
 
 ### Interaction
 
--   #### More tooltip settings | [**RFC**](<>) \| ![P2 small][p2-small]![not started][not-started]
+-   #### More tooltip settings | [**RFC**](https://github.com/uber/kepler.gl/issues/404) \| ![P2 small][p2-small]![not started][not-started]
 
     -   Allow customize tooltip order
 
     -   Allow customize tooltip based on layer
 
--   #### More Brushing settings | [**RFC**](<>) \| ![P1 small][p1-small]![not started][not-started]
+-   #### More Brushing settings | [**RFC**](https://github.com/uber/kepler.gl/issues/405) \| ![P1 small][p1-small]![not started][not-started]
 
     -   Allow select brush of origin or / target
 
@@ -364,7 +364,7 @@ We will improve the usability of layers, filters, and interactions based on freq
 
 ### Base Map
 
--   #### Allow loading base map tiles from a custom tile server | [**RFC**](<>) \| ![P1 medium][p1-medium]![not started][not-started]
+-   #### Allow loading base map tiles from a custom tile server | [**RFC**](https://github.com/uber/kepler.gl/issues/406) \| ![P1 medium][p1-medium]![not started][not-started]
 
     -   Allow a user to upload a Mapbox style J (with links to custom tile server)
 
@@ -372,13 +372,13 @@ We will improve the usability of layers, filters, and interactions based on freq
 
 ### Framework
 
--   #### Export data util functions | [**RFC**](<>) \| ![P1 small][p1-small]![not started][not-started]
+-   #### Export data util functions | [**RFC**](https://github.com/uber/kepler.gl/issues/407) \| ![P1 small][p1-small]![not started][not-started]
 
--   #### Allow UI customization | [**RFC**](<>) \| ![P1 small][p1-small]![not started][not-started]
+-   #### Allow UI customization | [**RFC**](https://github.com/uber/kepler.gl/issues/408) \| ![P1 small][p1-small]![not started][not-started]
 
     -   Allow config ui-state to customize the UI (e.g. hiding certain panels)
 
--   #### Provide backend connector | [**RFC**](<>) \| ![P0 medium][p0-medium]![not started][not-started]
+-   #### Provide backend connector | [**RFC**](https://github.com/uber/kepler.gl/issues/409) \| ![P0 medium][p0-medium]![not started][not-started]
 
 ## Milestone 4. Data Integration
 
@@ -386,25 +386,25 @@ Kepler.gl’s drag and drop CSV/JSON upload is easy and intuitive, however, user
 
 ### File Upload
 
--   #### Increase upload dataset limit | [**RFC**](<>) \| ![P1 medium][p1-medium]![not started][not-started]
+-   #### Increase upload dataset limit | [**RFC**](https://github.com/uber/kepler.gl/issues/410) \| ![P1 medium][p1-medium]![not started][not-started]
 
     -   Upload file larger than 250 MB using the binary buffer
 
     -   Re-construct string or JSON from the binary buffer
 
--   #### Support shapefile | [**RFC**](<>) \| ![P0 medium][p0-medium]![not started][not-started]
+-   #### Support shapefile | [**RFC**](https://github.com/uber/kepler.gl/issues/411) \| ![P0 medium][p0-medium]![not started][not-started]
 
     -   Allow drag & drop shapefiles (multiple file types)
 
     -   Config shapefile into kepler.gl data format
 
--   #### Support vector tile | [**RFC**](<>) \| ![P0 medium][p0-medium]![not started][not-started]
+-   #### Support vector tile | [**RFC**](https://github.com/uber/kepler.gl/issues/412) \| ![P0 medium][p0-medium]![not started][not-started]
 
     -   Allow drag & drop vector tile
 
     -   Config vector tile into kepler.gl data format
 
--   #### Support KML | [**RFC**](<>) \| ![P0 medium][p0-medium]![not started][not-started]
+-   #### Support KML | [**RFC**](https://github.com/uber/kepler.gl/issues/413) \| ![P0 medium][p0-medium]![not started][not-started]
 
     -   Allow drag & drop KML
 
@@ -412,13 +412,13 @@ Kepler.gl’s drag and drop CSV/JSON upload is easy and intuitive, however, user
 
 ### Data Manipulation
 
--   #### Allow spatial joining | [**RFC**](<>) \| ![P0 medium][p0-medium]![not started][not-started]
+-   #### Allow spatial joining | [**RFC**](https://github.com/uber/kepler.gl/issues/414) \| ![P0 medium][p0-medium]![not started][not-started]
 
     -   Add joining algorithm based on different joining types (left, right, inner, outer)
 
     -   Add UI to select features and unique columns to be joined on
 
--   #### Allow editing data types | [**RFC**](<>) \| ![P1 medium][p1-medium]![not started][not-started]
+-   #### Allow editing data types | [**RFC**](https://github.com/uber/kepler.gl/issues/415) \| ![P1 medium][p1-medium]![not started][not-started]
 
     -   Add UI to the data table to allow re-assign data type
 
@@ -426,13 +426,13 @@ Kepler.gl’s drag and drop CSV/JSON upload is easy and intuitive, however, user
 
 ### Location Data Integration
 
--   #### Load spatial data using 3rd party API | [**RFC**](<>) \| ![P0 medium][p0-medium]![not started][not-started]
+-   #### Load spatial data using 3rd party API | [**RFC**](https://github.com/uber/kepler.gl/issues/416) \| ![P0 medium][p0-medium]![not started][not-started]
 
     -   Geocoding with Google API
 
     -   Routing with OSRM
 
--   #### Read Movement data | [**RFC**](<>) \| ![P1 medium][p1-medium]![not started][not-started]
+-   #### Read Movement data | [**RFC**](https://github.com/uber/kepler.gl/issues/417) \| ![P1 medium][p1-medium]![not started][not-started]
 
 # Backlogs
 
