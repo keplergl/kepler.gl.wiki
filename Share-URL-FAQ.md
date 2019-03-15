@@ -1,1 +1,0 @@
-Placeholder for Frequently Asked Questions about Dropbox Upload (Share URL)
