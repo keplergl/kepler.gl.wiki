@@ -144,7 +144,7 @@ The top category of requests from our users is around the ability to easy share 
 
 For this milestone, we aim to add more functions around exporting and sharing through a range of channels. We will also branch out to other popular data science tools - tableau and juypter, and provide kepler.gl plugins.
 
--   #### Better image export | [**RFC**](https://github.com/uber/kepler.gl/issues/326) \| ![P0 small][p0-small]![not started][not-started]
+-   #### Better image export | [**RFC**](https://github.com/uber/kepler.gl/issues/326) \| ![P0 small][p0-small]![delivered][delivered]
 
     -   Fix image export silently fail
 
@@ -170,7 +170,7 @@ For this milestone, we aim to add more functions around exporting and sharing th
 
     -   Allow automatically load data with ?mapUrl= query string.
 
--   #### Publish kepler.gl to cdn | [**RFC**](https://github.com/uber/kepler.gl/issues/332) \| ![P0 medium][p0-medium]![in progress][in-progress]
+-   #### Publish kepler.gl to cdn | [**RFC**](https://github.com/uber/kepler.gl/issues/332) \| ![P0 medium][p0-medium]![delivered][delivered]
 
     Publish a kepler.gl bundle to cdn and automatically upgrade with every deploy. This will allow creating examples in codepen, exporting static map without inlining all source code.
 
@@ -182,7 +182,7 @@ For this milestone, we aim to add more functions around exporting and sharing th
 
     -   Publish a kepler.gl for Jupyter python package to load kepler.gl inside Jupyter notebook.
 
--   #### Embed an interactive map as HTML | [**RFC**](https://github.com/uber/kepler.gl/issues/327) \| ![P0 large][p0-large]![not started][not-started]
+-   #### Embed an interactive map as HTML | [**RFC**](https://github.com/uber/kepler.gl/issues/327) \| ![P0 large][p0-large]![delivered][delivered]
 
     -   In the demo app, we will allow export the current map as a single HTML with links to js in CDN. User has options to either hydrate data and config into the sample or export data/config as a separate JSON file.
 
