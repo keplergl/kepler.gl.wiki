@@ -176,7 +176,7 @@ For this milestone, we aim to add more functions around exporting and sharing th
 
     -   Add build script to create a umd bundle
 
--   #### kepler.gl for jupyter notebook | [**RFC**](https://github.com/uber/kepler.gl/issues/331) \| ![P0 medium][p0-medium]![in progress][in-progress]
+-   #### kepler.gl for jupyter notebook | [**RFC**](https://github.com/uber/kepler.gl/issues/331) \| ![P0 medium][p0-medium]![delivered][delivered]
 
     ![Kepler.gl for Jupyter Notebook](https://d1a3f4spazzrp4.cloudfront.net/kepler.gl/wiki/roadmap/jupyter.gif)
 
