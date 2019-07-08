@@ -212,13 +212,13 @@ For this milestone, we aim to add more functions around exporting and sharing th
 
 -   #### Publish public roadmap | [**RFC**](https://github.com/uber/kepler.gl/issues/387) \| ![P0 small][p0-small]![delivered][delivered]
 
--   #### Add Q&A and best practices | [**RFC**](https://github.com/uber/kepler.gl/issues/388) \| ![P0 medium][p0-medium]![not started][not-started]
-
--   #### Add API Documentations | [**RFC**](https://github.com/uber/kepler.gl/issues/325) \| ![P0 medium][p0-medium]![in progress][in-progress]
+-   #### Add API Documentations | [**RFC**](https://github.com/uber/kepler.gl/issues/325) \| ![P0 medium][p0-medium]![delivered][delivered]
 
     -   Write API Documentations on how to use the framework
 
     -   Use Documentation.js to automatically generate
+
+-   #### Add Q&A and best practices | [**RFC**](https://github.com/uber/kepler.gl/issues/388) \| ![P1 medium][p0-medium]![not started][not-started]
 
 ## Milestone 2. Advancing Geo-analytics
 
