@@ -10,65 +10,67 @@
 -   [Features][4]
     -   [Milestone 1. Performance and Ubiquitous][5]
         -   [Performance Improvement][6]
-            -   [GPU data filtering integration](#gpu-data-filtering-integration--rfc--)
-            -   [GPU aggregation layer integration](#gpu-aggregation-layer-integration--rfc--)
+            -   [GPU data filtering integration](#gpu-data-filtering-integration--rfc--) ![in progress][in-progress]
+            -   [GPU aggregation layer integration](#gpu-aggregation-layer-integration--rfc--) ![in progress][in-progress]
         -   [Easy Sharing and Embedding][7]
-            -   [Better image export](#better-image-export--rfc--)
-            -   [Save / share map via URL](#save--share-map-via-url--rfc--)
-            -   [Load data directly from an URL](#load-data-directly-from-an-url--rfc--)
-            -   [Publish kepler.gl to cdn](#publish-keplergl-to-cdn--rfc--)
-            -   [kepler.gl for jupyter notebook](#keplergl-for-jupyter-notebook--rfc--)
-            -   [Embed an interactive map as HTML](#embed-an-interactive-map-as-html--rfc--)
-            -   [Share directly to social media](#share-directly-to-social-media--rfc--)
-            -   [Export map as a video](#export-map-as-a-video--rfc--)
-            -   [Export map as a gif](#export-map-as-a-gif--rfc--)
+            -   [Better image export](#better-image-export--rfc--) ![delivered][delivered]
+            -   [Save / share map via URL](#save--share-map-via-url--rfc--) ![delivered][delivered]
+            -   [Load data directly from an URL](#load-data-directly-from-an-url--rfc--) ![delivered][delivered]
+            -   [Publish kepler.gl to cdn](#publish-keplergl-to-cdn--rfc--) ![delivered][delivered]
+            -   [kepler.gl for jupyter notebook](#keplergl-for-jupyter-notebook--rfc--) ![delivered][delivered]
+            -   [kepler.gl for Tableau](#keplergl-for-tableau--rfc--) ![in-progress][in-progress]
+            -   [Embed an interactive map as HTML](#embed-an-interactive-map-as-html--rfc--) ![delivered][delivered]
+            -   [Share directly to social media](#share-directly-to-social-media--rfc--) ![not started][not-started]
+            -   [Export map as a video](#export-map-as-a-video--rfc--) ![not started][not-started]
+            -   [Export map as a gif](#export-map-as-a-gif--rfc--) ![not started][not-started]
         -   [Documentation][8]
-            -   [Contribution Guidelines for GitHub community](#contribution-guidelines-for-github-community--rfc--)
-            -   [Publish public roadmap](#publish-public-roadmap--rfc--)
-            -   [Add Q&A and best practices](#add-qa-and-best-practices--rfc--)
-            -   [Add API Documentations](#add-api-documentations--rfc--)
+            -   [Contribution Guidelines for GitHub community](#contribution-guidelines-for-github-community--rfc--) ![delivered][delivered]
+            -   [Publish public roadmap](#publish-public-roadmap--rfc--) ![delivered][delivered]
+            -   [Add API Documentations](#add-api-documentations--rfc--) ![delivered][delivered]
+            -   [Add Q&A and best practices](#add-qa-and-best-practices--rfc--) ![not started][not-started]
+
     -   [Milestone 2. Advancing Geo-analytics][9]
         -   [Geo Operations][10]
-            -   [Allow drawing on map to create paths and polygons](#allow-drawing-on-map-to-create-paths-and-polygons--rfc--)
-            -   [Allow filtering by geo boundaries](#allow-filtering-by-geo-boundaries--rfc--)
-            -   [Able to highlight an area](#able-to-highlight-an-area--rfc--)
-            -   [Allow connecting points based on sequence](#allow-connecting-points-based-on-sequence--rfc--)
-            -   [Aggregate points by geo-boundaries](#aggregate-points-by-geo-boundaries--rfc--)
+            -   [Allow drawing on map to create paths and polygons](#allow-drawing-on-map-to-create-paths-and-polygons--rfc--) ![in progress][in-progress]
+            -   [Allow filtering by geo boundaries](#allow-filtering-by-geo-boundaries--rfc--) ![in progress][in-progress]
+            -   [Able to highlight an area](#able-to-highlight-an-area--rfc--) ![in progress][in-progress]
+            -   [Allow connecting points based on sequence](#allow-connecting-points-based-on-sequence--rfc--) ![not started][not-started]
+            -   [Aggregate points by geo-boundaries](#aggregate-points-by-geo-boundaries--rfc--) ![not started][not-started]
         -   [Advanced Layers][11]
-            -   [H3 aggregation in hexbin layer](#h3-aggregation-in-hexbin-layer--rfc--)
-            -   [Add edge bundling layer](#add-edge-bundling-layer--rfc--)
-            -   [Add Arrow layer](#add-arrow-layer--rfc--)
-            -   [Add traffic animation layer](#add-traffic-animation-layer--rfc--)
+            -   [H3 aggregation in hexbin layer](#h3-aggregation-in-hexbin-layer--rfc--) ![not started][not-started]
+            -   [Add edge bundling layer](#add-edge-bundling-layer--rfc--) ![not started][not-started]
+            -   [Add Arrow layer](#add-arrow-layer--rfc--) ![not started][not-started]
+            -   [Add traffic animation layer](#add-traffic-animation-layer--rfc--) ![in progress][in-progress]
     -   [Milestone 3. Improving Usability][12]
         -   [Layer][13]
-            -   [Allow layer annotations](#allow-layer-annotations--rfc--)
-            -   [Customize color scale and palette](#customize-color-scale-and-palette--rfc--)
-            -   [Allow opacity by value](#allow-opacity-by-value--rfc--)
-            -   [Allow duplicating a layer](#allow-duplicating-a-layer--rfc--)
+            -   [Allow layer annotations](#allow-layer-annotations--rfc--) ![not started][not-started]
+            -   [Customize color scale and palette](#customize-color-scale-and-palette--rfc--) ![in progress][in-progress]
+            -   [Allow opacity by value](#allow-opacity-by-value--rfc--) ![not started][not-started]
+            -   [Allow duplicating a layer](#allow-duplicating-a-layer--rfc--) ![not started][not-started]
         -   [Filter][14]
-            -   [Allow playback on other filter types](#allow-playback-on-other-filter-types--rfc--)
-            -   [Allow filter per layer](#allow-filter-per-layer--rfc--)
+            -   [Allow playback on other filter types](#allow-playback-on-other-filter-types--rfc--) ![not started][not-started]
+            -   [Allow filter per layer](#allow-filter-per-layer--rfc--) ![not started][not-started]
         -   [Interaction][15]
-            -   [More tooltip settings](#more-tooltip-settings--rfc--)
-            -   [More Brushing settings](#more-brushing-settings--rfc--)
+            -   [More tooltip settings](#more-tooltip-settings--rfc--) ![not started][not-started]
+            -   [More Brushing settings](#more-brushing-settings--rfc--) ![not started][not-started]
         -   [Base Map][16]
-            -   [Allow loading base map tiles from a custom tile server](#allow-loading-base-map-tiles-from-a-custom-tile-server--rfc--)
+            -   [Allow loading base map tiles from a custom tile server](#allow-loading-base-map-tiles-from-a-custom-tile-server--rfc--) ![in progress][in-progress]
         -   [Framework][17]
-            -   [Export data util functions](#export-data-util-functions--rfc--)
-            -   [Allow UI customization](#allow-ui-customization--rfc--)
-            -   [Provide backend connector](#provide-backend-connector--rfc--)
+            -   [Export data util functions](#export-data-util-functions--rfc--) ![not started][not-started]
+            -   [Allow UI customization](#allow-ui-customization--rfc--) ![not started][not-started]
+            -   [Provide backend connector](#provide-backend-connector--rfc--) ![not started][not-started]
     -   [Milestone 4. Data Integration][18]
         -   [File Upload][19]
-            -   [Increase upload dataset limit](#increase-upload-dataset-limit--rfc--)
-            -   [Support shapefile](#support-shapefile--rfc--)
-            -   [Support vector tile](#support-vector-tile--rfc--)
-            -   [Support KML](#support-kml--rfc--)
+            -   [Increase upload dataset limit](#increase-upload-dataset-limit--rfc--) ![not started][not-started]
+            -   [Support shapefile](#support-shapefile--rfc--) ![not started][not-started]
+            -   [Support vector tile](#support-vector-tile--rfc--) ![not started][not-started]
+            -   [Support KML](#support-kml--rfc--) ![not started][not-started]
         -   [Data Manipulation][20]
-            -   [Allow spatial joining](#allow-spatial-joining--rfc--)
-            -   [Allow editing data types](#allow-editing-data-types--rfc--)
+            -   [Allow spatial joining](#allow-spatial-joining--rfc--) ![not started][not-started]
+            -   [Allow editing data types](#allow-editing-data-types--rfc--) ![not started][not-started]
         -   [Location Data Integration][21]
-            -   [Load spatial data using 3rd party API](#load-spatial-data-using-3rd-party-api--rfc--)
-            -   [Read Movement data](#read-movement-data--rfc--)
+            -   [Load spatial data using 3rd party API](#load-spatial-data-using-3rd-party-api--rfc--) ![not started][not-started]
+            -   [Read Movement data](#read-movement-data--rfc--) ![not started][not-started]
 -   [Backlogs][22]
 
 # Background
@@ -181,6 +183,7 @@ For this milestone, we aim to add more functions around exporting and sharing th
     ![Kepler.gl for Jupyter Notebook](https://d1a3f4spazzrp4.cloudfront.net/kepler.gl/wiki/roadmap/jupyter.gif)
 
     -   Publish a kepler.gl for Jupyter python package to load kepler.gl inside Jupyter notebook.
+-   #### kepler.gl for Tableau | [**RFC**](https://github.com/keplergl/kepler.gl/issues/339) \| ![P0 medium][p0-medium]![in-progress][in-progress]
 
 -   #### Embed an interactive map as HTML | [**RFC**](https://github.com/uber/kepler.gl/issues/327) \| ![P0 large][p0-large]![delivered][delivered]
 
@@ -226,7 +229,7 @@ For this milestone, we aim to add more functions around exporting and sharing th
 
 Many users compare kepler.gl to Carto or ArcGIS.  Both apps offer extensive geospatial data operations such as buffering, clipping, aggregating by Geo. For this milestone, we will start adding basic geo operations to kepler.gl including free draw, filter by geometry, connect points to create path and aggregation by geo polygon.
 
--   #### Allow drawing on map to create paths and polygons | [**RFC**](https://github.com/uber/kepler.gl/issues/389) \| ![P0 large][p0-large]![not started][not-started]
+-   #### Allow drawing on map to create paths and polygons | [**RFC**](https://github.com/uber/kepler.gl/issues/389) \| ![P0 large][p0-large]![in progress][in-progress]
 
     ![Free Draw](https://d1a3f4spazzrp4.cloudfront.net/kepler.gl/wiki/roadmap/free_draw.png)
 
@@ -236,7 +239,7 @@ Many users compare kepler.gl to Carto or ArcGIS.  Both apps offer extensive geos
 
     -   In the drawing UI, allow a user to select layers to be filtered by the new geometry
 
--   #### Allow filtering by geo boundaries | [**RFC**](https://github.com/uber/kepler.gl/issues/390) \| ![P0 large][p0-large]![not started][not-started]
+-   #### Allow filtering by geo boundaries | [**RFC**](https://github.com/uber/kepler.gl/issues/390) \| ![P0 large][p0-large]![in progress][in-progress]
 
     -   Allow an option to ‘filter points by polygon’ in point layer, select polygons inside a Geojson layer or a polygon drew by the user to filter by.
 
@@ -244,7 +247,7 @@ Many users compare kepler.gl to Carto or ArcGIS.  Both apps offer extensive geos
 
     -   Allow an option to filter arcs/lines by whether it begins or end inside the polygon.
 
--   #### Able to highlight an area | [**RFC**](https://github.com/uber/kepler.gl/issues/391) \| ![P1 large][p1-large]![not started][not-started]
+-   #### Able to highlight an area | [**RFC**](https://github.com/uber/kepler.gl/issues/391) \| ![P1 large][p1-large]![in progress][in-progress]
 
     -   After a user draws a polygon on the map, allow selection of layers to highlight features contained by that polygon.
 
@@ -296,7 +299,7 @@ Besides layers with basic primitives, we are invested in bringing more advanced 
 
     -   Add a arow layer which takes origin lat, origin lng and azimuth as inputs for its primitives.
 
--   #### Add traffic animation layer | [**RFC**](https://github.com/uber/kepler.gl/issues/397) \| ![P1 medium][p1-medium]![not started][not-started]
+-   #### Add traffic animation layer | [**RFC**](https://github.com/uber/kepler.gl/issues/397) \| ![P1 medium][p1-medium]![in progress][in-progress]
 
     Deck.gl trip layer is probably the most popular layer so far. To support trip animation in kepler.gl, we will add a trip layer into it and allow customize animation.
 
@@ -322,7 +325,7 @@ We will improve the usability of layers, filters, and interactions based on freq
 
     -   Allow marking freely on a layer to add annotations
 
--   #### Customize color scale and palette | [**RFC**](https://github.com/uber/kepler.gl/issues/399) \| ![P0 small][p0-small]![not started][not-started]
+-   #### Customize color scale and palette | [**RFC**](https://github.com/uber/kepler.gl/issues/399) \| ![P0 small][p0-small]![in progress][in-progress]
 
     ![Enter Custom Palatte](https://d1a3f4spazzrp4.cloudfront.net/kepler.gl/wiki/roadmap/custom_palatte.png)
 
@@ -366,9 +369,7 @@ We will improve the usability of layers, filters, and interactions based on freq
 
 -   #### Allow loading base map tiles from a custom tile server | [**RFC**](https://github.com/uber/kepler.gl/issues/406) \| ![P1 medium][p1-medium]![not started][not-started]
 
-    -   Allow a user to upload a Mapbox style J (with links to custom tile server)
-
-    -   Dynamically request tile-based data
+    -   Allow a user to upload a Mapbox style (with links to custom tile server)
 
 ### Framework
 
@@ -400,7 +401,7 @@ Kepler.gl’s drag and drop CSV/JSON upload is easy and intuitive, however, user
 
 -   #### Support vector tile | [**RFC**](https://github.com/uber/kepler.gl/issues/412) \| ![P0 medium][p0-medium]![not started][not-started]
 
-    -   Allow drag & drop vector tile
+    -   Dynamically request tile-based data
 
     -   Config vector tile into kepler.gl data format
 
