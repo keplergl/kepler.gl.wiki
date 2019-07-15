@@ -105,7 +105,8 @@ Mar 1 2019 - Jun 30 2019
 
 Jul 1 2019 - Aug 30 2019
 
-![timeline](https://d1a3f4spazzrp4.cloudfront.net/kepler.gl/wiki/roadmap/timeline.png)
+![timeline](https://i.imgur.com/YFAdPaW.png)
+
 
 # Features
 
