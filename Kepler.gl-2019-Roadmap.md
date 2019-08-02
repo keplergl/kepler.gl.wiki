@@ -45,6 +45,7 @@
         -   [Layer][13]
             -   [Allow layer annotations](#allow-layer-annotations--rfc--) ![not started][not-started]
             -   [Customize color scale and palette](#customize-color-scale-and-palette--rfc--) ![in progress][in-progress]
+            -   [More scale options](#more-scale-options--rfc--) ![not started][not-started]
             -   [Allow opacity by value](#allow-opacity-by-value--rfc--) ![not started][not-started]
             -   [Allow duplicating a layer](#allow-duplicating-a-layer--rfc--) ![not started][not-started]
         -   [Filter][14]
@@ -332,9 +333,10 @@ We will improve the usability of layers, filters, and interactions based on freq
 
     -   Allow inputting value & range for each assigned color
 
-    -   Add log and Jenkins natural break scale
-
     -   Allow inputting custom color palette
+
+-   #### More scale options | [**RFC**](https://github.com/uber/kepler.gl/issues/652) \| ![P0 small][p0-small]![not-started][not-started]
+    -   Add log, sqrt and Jenkins natural break scale
 
 -   #### Allow opacity by value | [**RFC**](https://github.com/uber/kepler.gl/issues/400) \| ![P1 small][p1-small]![not started][not-started]
 
